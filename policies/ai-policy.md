@@ -1,5 +1,9 @@
 # OpenSSL AI Code and Documentation Contribution Policy
 
+First issued 2026-06-10
+
+Last modified 2026-06-10
+
 ## Overview
 
 OpenSSL welcomes contributions from all developers, including those who use

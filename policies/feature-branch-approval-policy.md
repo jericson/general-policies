@@ -1,5 +1,9 @@
 # Feature Branch Approval Policy
 
+First issued 2024-02-29
+
+Last modified 2025-12-04
+
 The [Time-based Release Policy] defines a regular twice-a-year schedule for new
 OpenSSL versions. In the case of large features that cannot reasonably be
 implemented and reviewed within a single PR there is a risk that only an

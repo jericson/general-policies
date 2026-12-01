@@ -1,5 +1,9 @@
 # Policy for OpenSSL Committers
 
+First issued 2017-07-02
+
+Last modified 2026-08-18
+
 ## Who is a committer?
 
 OpenSSL committers are contributors who have commit access to the OpenSSL

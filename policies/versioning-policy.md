@@ -1,5 +1,9 @@
 # OpenSSL release versioning policy
 
+First issued 2014-12-23
+
+Last modified 2025-12-04
+
 This document describes the release versioning scheme used by the OpenSSL
 project from version 3.0.0 onwards.  It also details the level of [ABI] and
 [API] compatibility each version represents.

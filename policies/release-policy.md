@@ -1,5 +1,9 @@
 # Time-based Release Policy
 
+First issued 2023-08-09
+
+Last modified 2026-10-29
+
 This policy outlines the systematic process followed for the time-based release
 of the OpenSSL software library. The approach aims to deliver regular,
 predictable updates and innovations to users while maintaining optimal workflow

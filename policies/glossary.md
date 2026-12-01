@@ -1,5 +1,9 @@
 # Glossary of OpenSSL terms
 
+First issued 2022-02-17
+
+Last modified 2026-05-11
+
 This is a _glossary of terms_, it does not include any _formal definitions_ of
 the included terms.  It does, however, link to the _formal definition_ where
 appropriate.  In the event in a conflict between this glossary and the

@@ -1,5 +1,9 @@
 # Release Artifacts Signing Policy
 
+First issued 2026-05-11
+
+Last modified 2026-06-03
+
 This policy covers the cryptographic signing of release artifacts produced by OpenSSL Library
 release automation, the keys and certificates used to produce those signatures, their lifecycle,
 and the response to a suspected compromise.

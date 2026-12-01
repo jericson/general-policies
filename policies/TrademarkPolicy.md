@@ -1,6 +1,8 @@
 # Trademark Policy
 
-Last modified 2024-10-08
+First issued 2017-10-27
+
+Last modified 2024-12-13
 
 ## Purpose
 

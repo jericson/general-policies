@@ -1,5 +1,9 @@
 # Security Policy
 
+First issued 2014-09-07
+
+Last modified 2026-10-29
+
 ## Reporting security issues
 
 If you wish to report a possible security issue in OpenSSL please
